@@ -1,0 +1,3 @@
+MOUNT_COSTUME_SELECTED_MOUNT	You have selected %s as mount. Click Apply button.
+MOUNT_COSTUME_SELECTED_BONUS	You have selected %s as bonus. Click Apply button.
+MOUNT_COSTUME_SUMMON_ITEM_TOOLTIP	Hold Ctrl + Right click to open menu.

@@ -1,0 +1,1 @@
+Add into player table 3 new columns with attributes: type - int, length - 11, not null, default - 0 => mount_costume_vnum, mount_costume_bonus, mount_costume_bonus_value

@@ -1,0 +1,20 @@
+"mount_costume_applied_mount_vnum";
+"You have successfully applied new mount";
+
+"mount_costume_applied_mount_bonus";
+"You have successfully applied new mount bonus";
+
+"mount_costume_same_mount_vnum";
+"You already use this mount!";
+
+"mount_costume_same_mount_bonus";
+"You already use this bonus!";
+
+"mount_costume_no_items";
+"You do not have enough items!";
+
+"mount_costume_not_selected";
+"You have to select mount to apply!";
+
+"mount_bonus_not_selected";
+"You have to select bonus to apply!";
